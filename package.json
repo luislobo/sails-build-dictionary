@@ -17,6 +17,6 @@
   },
   "dependencies": {
     "include-all": "~0.1.7",
-    "lodash": "~2.4.1"
+    "lodash": "~4.18.1"
   }
 }
